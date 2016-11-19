@@ -2,6 +2,8 @@
 
 Badmars units should be simple. The complexity of the game lies in the giant world and community interactions, the units and buildings should consist of simple micro that lies under complex macro.
 
+Mostly stealing  the initial unit composition from Boundless Planet, with some changes.
+
 ## Movement Types
 
 * Air Units
@@ -25,24 +27,34 @@ Maybe in the future:
  * rapid fire
  * weak
  * long range (maybe 10 tiles)
+ * can attack air
 * Cannon
  * medium reload
  * good damage
  * medium/short range (maybe 4 tiles)
+ * cannot attack air
 * Heavy Cannon
  * longer reload
  * high damage
  * medium/short range (maybe 5 tiles)
  * more DPS than regular cannon
+ * cannot attack air
 * Artillery
  * very long reload
  * super high damage
  * long range (maybe 10 tiles)
  * maybe about the same DPS as a regular cannon
+ * cannot attack air
 * Heavy Artillery
  * very very long reload
  * super super high damage (but maybe not one-shot?)
  * very long range (maybe 15 tiles) that is longer than vision
+ * cannot attack air
+* Flak
+ * medium reload
+ * very high damage
+ * decent range
+ * can only attack air
 
 ## Units
 
@@ -75,8 +87,60 @@ Maybe in the future:
  * more fuel usage than artillery, about the same fuel to DPS ratio as a heavy tank.
  * high health
  * OK-ish vision, however attack range is farther than vision, so combo with other units.
+* anti-air
+ * flak gun
+ * about as fast as a tank
+ * more health than a tank
+ * about as much fuel usage as a tank
+* Builder
+ * no attack
+ * faster than transport, slower than tank
+ * can construct buildings
+ * no iron storage, has to have a nearby storage unit for resources.
+* Transport
+ * no attack
+ * slower than builder
+ * can carry resources to make buildings.
+ * can transfer iron between buildings either once manually, or on an automatic supply route.
+
 
 ### Air
 
+* Air Scout
+ * laser
+ * attack both air and ground/naval
+ * very fast
+ * high fuel usage
+ * weak defense
+* Plane
+ * Cannon
+ * attacks both air and ground/navel
+ * Fast (but slower than air scout)
+ * very high fuel usage
+ * weak defense
+* Bomber
+ * Very heavy attack, mainly for buildings (can one-shot most/all units)
+ * slow reload
+ * can only attack ground/naval
+ * slower than planes
+ * very high fuel usage
+ * weak defense
+* Air Transport
+ * no attack
+ * can transport 1 ground unit
+ * weak defense
+ * obscene fuel usage
+ * high cargo capacity
+ * slow
+
+### Naval
+
 ## Buildings
 
+* Wall
+* Storage
+* Factory
+* Command Center? (not sure on this one)
+* Airport
+* Shipyard
+* Defense Cannon
