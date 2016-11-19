@@ -1,0 +1,1 @@
+Perhaps the atmosphere is hostile, and units need fuel to power an environmental shield. This would answer the question for 'why units slowly die when out of fuel'
