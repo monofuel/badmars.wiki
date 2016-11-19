@@ -46,5 +46,37 @@ Maybe in the future:
 
 ## Units
 
+
+### Ground
+* Tank
+ * regular cannon
+ * slow-ish
+ * ok-ish fuel usage
+ * ok-ish health
+ * main bread-and-butter cannon fodder unit
+* Scout
+ * laser
+ * longer vision
+ * low fuel usage
+ * low health
+* Heavy Tank
+ * heavy cannon
+ * same speed as regular tank
+ * slightly worse fuel usage, but more DPS, for a worse fuel to DPS ratio than regular tank
+ * better health than regular tank
+* Artillery
+ * artillery gun
+ * slower than tanks
+ * about the same fuel to DPS ratio as a tank
+ * better health than regular tank
+* Heavy Artillery
+ * heavy artillery gun
+ * same speed as artillery
+ * more fuel usage than artillery, about the same fuel to DPS ratio as a heavy tank.
+ * high health
+ * OK-ish vision, however attack range is farther than vision, so combo with other units.
+
+### Air
+
 ## Buildings
 
