@@ -135,12 +135,47 @@ Maybe in the future:
 
 ### Naval
 
+* Small Ship
+ * artillery gun
+ * flak cannon
+ * can attack long range land/naval or close range air
+ * ok fuel usage
+ * ok speed
+ * better fuel to DPS ratio than most units
+* Large Ship
+ * Heavy artillery gun
+ * can only attack air/naval
+ * ok fuel usage
+ * slightly slower than small ship
+ * best fuel/dps ratio of all units
+* Transport Ship
+ * no guns
+ * ok fuel usage
+ * slower than small ship
+ * can transport several ground units
+ * can transport an insane amount of resources
+ * good defense
+
 ## Buildings
 
 * Wall
+ * stationary high-HP unit with no vision
+* Gate
+ * like a wall, except it only allows allies through. slightly weaker than a normal wall.
 * Storage
+ * Stores resources and supplies them to the nearby area
 * Factory
+ * Makes ground units
 * Command Center? (not sure on this one)
+ * Possible 'base definer' unit that combines resource stores of everything within range.
+ * makes base layout simpler. this building would define the resource area instead of storage.
+ * What to do if bases overlap?  maybe don't allow this?
 * Airport
+ * makes air units
 * Shipyard
+ * makes naval units
 * Defense Cannon
+ * great bang for buck defensive unit
+ * can attack ground/naval and air
+* Power Plant? (not sure on this one)
+ * use fuel and provide power to the base for factories and defenses
