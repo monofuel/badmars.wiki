@@ -16,12 +16,12 @@ Maybe in the future:
 * Underwater Units
 * High Altitude Units
 
-## Utility types
+## Utility Types
 
 * Construction
 * Resource Storage
 
-## Attack types
+## Attack Types
 
 * Laser
  * rapid fire
