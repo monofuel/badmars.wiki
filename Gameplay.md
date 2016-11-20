@@ -2,7 +2,7 @@
 
 Most modern RTS games focus on micro (eg: starcraft). MOBAs, if you consider them RTS, could be considered micro to an extreme degree.
 
-Unit micro in BadMars is very simple. You can tell your tanks to focus target specific units down. Units do the same attack no matter how damaged, so it's a good idea to kill units as fast as possible. Units much slower than other RTS games, so any fancy maneuvers like flanking would have to be planned and staged in advance.
+Unit micro in BadMars is very simple. You can tell your tanks to focus target specific units down. Units do the same attack no matter how damaged, so it's a good idea to kill units as fast as possible. Units move much slower than other RTS games, so any fancy maneuvers like flanking would have to be planned and staged in advance.
 
 ## Macro
 
